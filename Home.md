@@ -1,2 +1,2 @@
-[Functional Requirements](https://github.com/cgirlamo/Smapp/wiki/_new)
+[Functional Requirements](https://github.com/cgirlamo/Smapp/wiki/Functional-Requirements)
 
